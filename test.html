@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stop Kontak Lampu</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+    img {
+      width: 150px;
+      height: auto;
+      margin: 20px;
+    }
+    button {
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+    button.off {
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💡 Stop Kontak Lampu</h1>
+  <img id="lampu" src="lampu-off.jpg" alt="Lampu Mati">
+  <br>
+  <button id="tombol" onclick="toggleLampu()">Nyalakan Lampu</button>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
